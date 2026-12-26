@@ -1,0 +1,10 @@
+Stuffs I've learned:
+AWS Overview
+AWS Console
+AWS CLI
+AWS Cloudshell
+IAM S3
+SDK
+AWS PARAM Store
+EC2
+Cloudshell
