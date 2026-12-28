@@ -6,5 +6,16 @@ AWS Cloudshell
 IAM S3
 SDK
 AWS PARAM Store
-EC2
+AWS EC2
 Cloudshell
+Amazon Open Search
+Ingress
+Reverse Proxy
+DNS:
+    NGINX
+    APACHE
+SSL
+SSH
+IPV4/IPV6
+VPC
+Security Groups
