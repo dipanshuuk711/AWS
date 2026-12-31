@@ -13,7 +13,6 @@ Ingress
 Reverse Proxy
 DNS:
     NGINX
-    APACHE
 SSL
 SSH
 IPV4/IPV6
@@ -21,3 +20,4 @@ VPC
 Security Groups
 AWS ECS: Elastic Container Service
 AWS ECR : Elastic Container Registry
+AWS EB : Elastic Beanstalk
